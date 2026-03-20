@@ -1,0 +1,64 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brandIcon {
+  font-size: 1.2rem;
+}
+
+.brandName {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #818cf8;
+  letter-spacing: 0.3px;
+}
+
+.navStats {
+  display: flex;
+  gap: 20px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.navStats span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.boardWrapper {
+  flex: 1;
+  overflow-x: auto;
+  padding: 24px;
+}
+
+.board {
+  display: flex;
+  gap: 16px;
+  min-width: max-content;
+}
+
+.footer {
+  text-align: center;
+  color: var(--border);
+  font-size: 0.72rem;
+  padding: 16px;
+}
